@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>br-netsuite</title>
+<style>
+:root{--bg:#f6f7f9;--card:#ffffff;--text:#16181d;--muted:#5b6170;--line:#e2e5ea;--brand:#1f5f8b;--brand-ink:#ffffff;--brand-soft:#e3eef6;--warm:#b5651d;--warm-soft:#f8ecdf;--green:#2f7a4b;--green-soft:#e4f2e9;--hero:#0f2a3d}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121417;--card:#1b1e23;--text:#eceef2;--muted:#a3a9b5;--line:#2e333b;--brand:#7fb6dc;--brand-ink:#0f1a22;--brand-soft:#1d2d39;--warm:#e0a66b;--warm-soft:#33261a;--green:#7cc79a;--green-soft:#1c2e23;--hero:#0b1a26}}
+:root[data-theme="dark"]{--bg:#121417;--card:#1b1e23;--text:#eceef2;--muted:#a3a9b5;--line:#2e333b;--brand:#7fb6dc;--brand-ink:#0f1a22;--brand-soft:#1d2d39;--warm:#e0a66b;--warm-soft:#33261a;--green:#7cc79a;--green-soft:#1c2e23;--hero:#0b1a26}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:inherit}
+</style>
+</head>
+<body>
+<header>
+<div style="background:var(--hero);color:#f2f5f8">
+<nav style="max-width:1040px;margin:0 auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between">
+<strong style="font-size:18px">br-netsuite</strong>
+<span style="display:flex;flex-wrap:wrap;gap:14px;font-size:14px"><a href="#cursos" style="text-decoration:none;opacity:.85">Cursos</a><a href="#perguntas" style="text-decoration:none;opacity:.85">Perguntas</a><a href="#experiencias" style="text-decoration:none;opacity:.85">Experiências</a><a href="#podcast" style="text-decoration:none;opacity:.85">Podcast</a><a href="#gratis" style="text-decoration:none;opacity:.85">Conteúdo grátis</a><a href="#sobre" style="text-decoration:none;opacity:.85">Sobre</a></span>
+</nav>
+<div style="max-width:1040px;margin:0 auto;padding:40px 16px 56px">
+<p style="margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#9fcbe8;font-weight:600">NetSuite em português, sem complicação</p>
+<h1 style="margin:0 0 14px;font-size:clamp(30px,6.5vw,48px);line-height:1.12;max-width:760px">O básico do NetSuite que funciona, explicado de um jeito simples</h1>
+<p style="margin:0 0 24px;font-size:18px;opacity:.85;max-width:640px">Para quem está começando: consultores júnior, usuários e equipes que acabaram de receber o sistema. Aulas curtas, exemplos do dia a dia e um espaço para tirar dúvidas.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="#cursos" style="background:#7fb6dc;color:#0f1a22;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:10px">Ver os cursos</a>
+<a href="#podcast" style="border:1px solid rgba(255,255,255,.4);color:#f2f5f8;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:10px">Ouvir o podcast</a>
+</div>
+</div>
+</div>
+</header>
+
+<style>
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.sec{padding:48px 0}
+.sec h2{font-size:clamp(24px,4.5vw,32px);margin:0 0 8px}
+.sec .sub{color:var(--muted);margin:0 0 24px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column}
+.tag{align-self:flex-start;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.t1{background:var(--brand-soft);color:var(--brand)}.t2{background:var(--warm-soft);color:var(--warm)}.t3{background:var(--green-soft);color:var(--green)}
+.card h3{margin:0 0 6px;font-size:18px;line-height:1.3}
+.card .meta{font-size:13px;color:var(--muted);margin:0 0 10px}
+.card ul{margin:0 0 14px;padding-left:18px;font-size:14px;color:var(--muted)}
+.card .price{margin-top:auto;font-size:20px;font-weight:800}
+.btn{display:block;text-align:center;margin-top:10px;background:var(--brand);color:var(--brand-ink);text-decoration:none;font-weight:700;padding:11px;border-radius:10px}
+.bundle{margin-top:16px;background:var(--green-soft);border-radius:14px;padding:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+</style>
+<style>
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.who div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.who strong{display:block;font-size:16px;margin-bottom:4px}
+.who p{margin:0;color:var(--muted);font-size:14px}
+</style>
+<section class="sec" style="padding-bottom:16px"><div class="wrap">
+<h2>Para quem é</h2>
+<p class="sub">Tudo em português, sem jargão desnecessário. Quando aparece um termo do sistema em inglês, a gente explica o que ele quer dizer.</p>
+<div class="who">
+<div><strong>Consultor júnior</strong><p>Entenda como o NetSuite se organiza antes do primeiro projeto.</p></div>
+<div><strong>Usuário do cliente</strong><p>Aprenda as tarefas do seu dia: lançar, aprovar, consultar e emitir.</p></div>
+<div><strong>Quem está migrando de outro ERP</strong><p>Veja onde ficam no NetSuite as coisas que você já fazia.</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="cursos"><div class="wrap">
+<h2>Cursos</h2>
+<p class="sub">Compre um curso por vez ou o pacote completo. Acesso vitalício, certificado e área de perguntas em todos.</p>
+<div class="grid">
+<div class="card" style="border:2px solid var(--green)"><span class="tag t3">Comece por aqui</span><h3>NetSuite do zero, em português simples</h3><p class="meta">~4 h · 20 aulas · certificado</p><ul><li>Como o sistema é organizado</li><li>Cadastros: cliente, fornecedor e item</li><li>Pedido, fatura e pagamento</li><li>Buscas salvas e relatórios básicos</li><li>Glossário dos termos em inglês</li></ul><p class="price">R$ [a definir]</p><a class="btn" href="#inscricao">Quero me inscrever</a></div>
+<div class="card"><span class="tag t1">Intermediário</span><h3>Fiscal Brasil no NetSuite</h3><p class="meta">~6 h · 28 aulas · certificado</p><ul><li>NF-e e NFS-e na prática</li><li>Retenções e SPED</li><li>Reforma tributária: IBS e CBS</li></ul><p class="price">R$ [a definir]</p><a class="btn" href="#inscricao">Quero me inscrever</a></div>
+<div class="card"><span class="tag t2">Avançado</span><h3>SuiteScript para quem implanta</h3><p class="meta">~8 h · 32 aulas · código-fonte</p><ul><li>Workflow ou script</li><li>Suitelets, User Events e Scheduled</li><li>Relatórios customizados</li></ul><p class="price">R$ [a definir]</p><a class="btn" href="#inscricao">Quero me inscrever</a></div>
+<div class="card"><span class="tag t3">Gestão</span><h3>Go-live sem sustos</h3><p class="meta">~3 h · 15 aulas · modelos para baixar</p><ul><li>Levantamento de pendências</li><li>Treinamento de usuários</li><li>Virada e pós-go-live</li></ul><p class="price">R$ [a definir]</p><a class="btn" href="#inscricao">Quero me inscrever</a></div>
+</div>
+<div class="bundle"><div><strong style="font-size:18px">Pacote completo: os 4 cursos</strong><br><span style="color:var(--muted);font-size:14px">Cerca de 21 horas de aula, com desconto sobre a compra separada.</span></div><a class="btn" href="#inscricao" style="margin-top:0;padding:11px 22px">R$ [a definir]</a></div>
+</div></section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.how div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.how b{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--brand-soft);color:var(--brand);align-items:center;justify-content:center;margin-bottom:8px}
+.how p{margin:4px 0 0;color:var(--muted);font-size:14px}
+</style>
+<section class="sec" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<h2>Como funciona</h2>
+<p class="sub">Parecido com as plataformas de curso que você já conhece.</p>
+<div class="how">
+<div><b>1</b><strong>Escolha o curso</strong><p>Veja o conteúdo de cada módulo antes de comprar.</p></div>
+<div><b>2</b><strong>Assista no seu tempo</strong><p>Aulas de 5 a 12 minutos, no computador ou no celular.</p></div>
+<div><b>3</b><strong>Pratique</strong><p>Quiz por módulo, exercícios e material para baixar.</p></div>
+<div><b>4</b><strong>Receba o certificado</strong><p>Ao concluir, para mostrar no LinkedIn.</p></div>
+</div>
+</div></section>
+
+<style>
+.qa{display:grid;gap:10px}
+.qa div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.qa .q{font-weight:700}
+.qa .info{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;font-size:12px}
+.qa .info span{padding:2px 8px;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-weight:600}
+.qa .info em{color:var(--muted);font-style:normal}
+.ask{margin-top:16px;background:var(--brand-soft);border-radius:14px;padding:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+</style>
+<section class="sec" id="perguntas"><div class="wrap">
+<h2>Perguntas e respostas</h2>
+<p class="sub">Um espaço aberto para quem está começando perguntar sem receio. As respostas vêm de consultores com experiência. As perguntas abaixo são exemplos de como o espaço vai ficar.</p>
+<div class="qa">
+<div><p class="q" style="margin:0">Qual a diferença entre pedido de venda e fatura?</p><div class="info"><span>Vendas</span><em>exemplo</em></div></div>
+<div><p class="q" style="margin:0">Como faço uma busca salva para ver as faturas em aberto do mês?</p><div class="info"><span>Buscas salvas</span><em>exemplo</em></div></div>
+<div><p class="q" style="margin:0">Por que não consigo lançar em um período que já foi fechado?</p><div class="info"><span>Contabilidade</span><em>exemplo</em></div></div>
+<div><p class="q" style="margin:0">Onde vejo o motivo de uma nota fiscal ter sido rejeitada?</p><div class="info"><span>Fiscal</span><em>exemplo</em></div></div>
+</div>
+<div class="ask"><div><strong style="font-size:17px">Ficou com alguma dúvida?</strong><br><span style="color:var(--muted);font-size:14px">Mande sua pergunta. As melhores viram aula, post ou tema do podcast.</span></div><a class="btn" href="#inscricao" style="margin-top:0;padding:11px 22px">Enviar pergunta</a></div>
+</div></section>
+
+<style>
+.xp{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.xp div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.xp small{font-weight:700}
+.xp p{margin:6px 0 0;color:var(--muted);font-size:14px}
+</style>
+<section class="sec" id="experiencias" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<h2>Experiências do dia a dia</h2>
+<p class="sub">Consultores e clientes contam como fazem as tarefas comuns da ferramenta: o que funciona, o que deu errado e o atalho que economiza tempo. Os relatos abaixo são temas sugeridos, ainda sem autores.</p>
+<div class="xp">
+<div style="background:var(--bg)"><small style="color:var(--green)">Cliente · Financeiro</small><strong style="display:block;margin-top:4px">Como fechamos o mês no NetSuite</strong><p>Relato de: [convidado a definir]</p></div>
+<div style="background:var(--bg)"><small style="color:var(--brand)">Consultor</small><strong style="display:block;margin-top:4px">Meu primeiro projeto como júnior</strong><p>Relato de: [convidado a definir]</p></div>
+<div style="background:var(--bg)"><small style="color:var(--green)">Cliente · Faturamento</small><strong style="display:block;margin-top:4px">Emitir nota todo dia sem dor de cabeça</strong><p>Relato de: [convidado a definir]</p></div>
+<div style="background:var(--bg)"><small style="color:var(--brand)">Consultor</small><strong style="display:block;margin-top:4px">Os erros de cadastro que mais vejo</strong><p>Relato de: [convidado a definir]</p></div>
+</div>
+<div class="ask" style="background:var(--green-soft)"><div><strong style="font-size:17px">Tem uma experiência para contar?</strong><br><span style="color:var(--muted);font-size:14px">Consultor ou cliente, sua história ajuda quem está começando.</span></div><a class="btn" href="#inscricao" style="margin-top:0;padding:11px 22px;background:var(--green)">Contar minha experiência</a></div>
+</div></section>
+
+<style>
+.ep{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.ep div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.ep small{color:var(--warm);font-weight:700}
+.ep p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chips span{background:var(--warm-soft);color:var(--warm);font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.guest{margin-top:20px;border:2px dashed var(--warm);border-radius:14px;padding:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+</style>
+<section class="sec" id="podcast"><div class="wrap">
+<h2>Podcast <span style="color:var(--muted);font-weight:400;font-size:18px">[nome a definir]</span></h2>
+<p class="sub">Conversas a cada 15 dias com quem vive o NetSuite de todos os lados. Em vídeo e áudio.</p>
+<div class="chips"><span>Consultores</span><span>Desenvolvedores</span><span>Vendedores</span><span>Clientes</span><span>Usuários</span><span>Contadores</span><span>Parceiros</span></div>
+<div class="ep">
+<div><small>EP 01 · em breve</small><strong style="display:block">Por que escolhemos o NetSuite</strong><p>Com um cliente que já virou a chave.</p></div>
+<div><small>EP 02 · em breve</small><strong style="display:block">Como se vende ERP em nuvem no Brasil</strong><p>Com um executivo de contas.</p></div>
+<div><small>EP 03 · em breve</small><strong style="display:block">O dia a dia de quem usa o sistema</strong><p>Com um usuário do financeiro.</p></div>
+<div><small>EP 04 · em breve</small><strong style="display:block">Fiscal brasileiro e a reforma tributária</strong><p>Com um contador.</p></div>
+</div>
+<div class="guest"><div><strong style="font-size:17px">Quer participar como convidado?</strong><br><span style="color:var(--muted);font-size:14px">Consultor, desenvolvedor, cliente ou usuário: conte sua história.</span></div><a class="btn" href="#inscricao" style="margin-top:0;padding:11px 22px;background:var(--warm)">Quero participar</a></div>
+</div></section>
+
+<style>
+.free{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.free div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:15px}
+.free span{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+</style>
+<section class="sec" id="gratis" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<h2>Conteúdo grátis</h2>
+<p class="sub">Toda semana tem dica nova no LinkedIn. Um gostinho do que os cursos aprofundam.</p>
+<div class="free">
+<div><strong>5 pendências que sempre aparecem no go-live</strong><span>Carrossel</span></div>
+<div><strong>O que muda em 2027 com a reforma tributária</strong><span>Artigo</span></div>
+<div><strong>Workflow ou script? Como eu decido</strong><span>Carrossel</span></div>
+<div><strong>Um Suitelet que economizou horas de trabalho</strong><span>Vídeo curto</span></div>
+</div>
+<p style="margin:18px 0 0"><a href="#sobre" style="color:var(--brand);font-weight:700">Siga no LinkedIn: [link do perfil]</a></p>
+</div></section>
+
+<section class="sec" id="sobre"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;align-items:center">
+<div style="aspect-ratio:1/1;max-width:280px;width:100%;border-radius:20px;background:var(--brand-soft);display:flex;align-items:center;justify-content:center;color:var(--brand);font-weight:700">[sua foto]</div>
+<div>
+<h2 style="margin:0 0 8px;font-size:clamp(24px,4.5vw,32px)">Sobre o instrutor</h2>
+<p style="margin:0 0 12px;font-size:17px"><strong>Rodrigo Nunes</strong>, consultor de implantação Oracle NetSuite.</p>
+<p style="margin:0;color:var(--muted)">Atua em implantações no Brasil com localização fiscal, customização em SuiteScript e go-live. [Complete com anos de experiência, número de projetos e certificações.]</p>
+</div>
+</div></section>
+
+<style>
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700}
+.faq p{margin:10px 0 0;color:var(--muted)}
+</style>
+<section class="sec" style="background:var(--card);border-top:1px solid var(--line)"><div class="wrap faq">
+<h2>Perguntas frequentes</h2>
+<details><summary>Preciso já saber NetSuite?</summary><p>Não para o curso "NetSuite do zero". Os outros pedem o básico do sistema.</p></details>
+<details><summary>Por quanto tempo tenho acesso?</summary><p>[Defina: acesso vitalício ou por período.]</p></details>
+<details><summary>Tem certificado?</summary><p>Sim, ao concluir todas as aulas do curso.</p></details>
+<details><summary>Tem garantia?</summary><p>[Defina a política de reembolso, por exemplo 7 dias.]</p></details>
+<details><summary>Os cursos são oficiais da Oracle?</summary><p>Não. São cursos independentes, sem ligação com a Oracle.</p></details>
+</div></section>
+
+<section id="inscricao" style="padding:48px 16px;text-align:center;background:var(--hero);color:#f2f5f8">
+<h2 style="margin:0 0 10px;font-size:clamp(24px,4.5vw,32px)">Seja avisado do lançamento</h2>
+<p style="margin:0 auto 18px;max-width:560px;opacity:.85">[Aqui entra o botão de compra ou o formulário da plataforma escolhida.]</p>
+<span style="display:inline-block;background:#7fb6dc;color:#0f1a22;font-weight:700;padding:12px 22px;border-radius:10px">[Botão da plataforma]</span>
+</section>
+
+<footer style="padding:24px 16px 36px;text-align:center;color:var(--muted);font-size:13px">
+<p style="margin:0 0 6px">br-netsuite · Tubarão/SC</p>
+<p style="margin:0">Oracle e NetSuite são marcas registradas da Oracle. Este site não tem ligação com a Oracle.</p>
+</footer>
+</body>
+</html>
